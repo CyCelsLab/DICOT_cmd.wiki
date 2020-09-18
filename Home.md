@@ -41,6 +41,7 @@ A. How to get started:
 1. It will ask if you want to save the tracking output.
 
 1. The code stores the following files in the output folder:
+
             trackingmovie.tif (movie with reconstructed tracks)
             trajectories.txt (XYT trajectories) 
             untracked.txt (those segmented points not tracked)
